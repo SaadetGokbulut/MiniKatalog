@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "id": 17,
+      "name": "AirPods Pro (2nd Gen)",
+      "category": "Ses",
+      "subtitle": "Aktif gürültü engellemeli kulak içi kulaklık.",
+      "description": "Silikon uçlar, kompakt şarj kutusu ve şeffaf mod ile günlük kullanıma uygun kablosuz kulaklık.",
+      "price": 249,
+      "currency": "USD",
+      "image": "assets/images/airpods.png",
+      "specs": {
+        "Çip": "H2",
+        "Ses": "Spatial Audio",
+        "Case": "USB-C"
+      }
+    },
+    {
+      "id": 18,
+      "name": "AirPods Max",
+      "category": "Ses",
+      "subtitle": "Kulak üstü kablosuz kulaklık.",
+      "description": "Geniş kulak yastıkları ve aktif gürültü engelleme, uzun dinleme seanslarında konfor sağlar.",
+      "price": 549,
+      "currency": "USD",
+      "image": "assets/images/airpods_max.png",
+      "specs": {
+        "Driver": "Dynamic",
+        "Cancellation": "Active Noise",
+        "Materials": "Mesh canopy"
+      }
+    },
+    {
+      "id": 20,
+      "name": "HomePod Mini",
+      "category": "Ses",
+      "subtitle": "Küçük boyutlu akıllı hoparlör.",
+      "description": "Kompakt gövdesiyle dar alanlara sığar. 360 derece ses ve uyumlu cihazlarla akıllı ev kontrolü sunar.",
+      "price": 99,
+      "currency": "USD",
+      "image": "assets/images/homepod_mini.png",
+      "specs": {
+        "Boyut": "3.3 inches",
+        "Ses": "360-degree",
+        "Renk": "5 colors"
+      }
+    },
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "category": "Telefon",
+      "subtitle": "Titanyum gövdeli akıllı telefon.",
+      "description": "A17 Pro çip, özelleştirilebilir eylem düğmesi ve 48 MP ana kameraya sahip telefon.",
+      "price": 999,
+      "currency": "USD",
+      "image": "assets/images/iphone.png",
+      "specs": {
+        "Çip": "A17 Pro",
+        "Malzeme": "Titanium",
+        "Kamera": "48MP Main"
+      }
+    },
+    {
+      "id": 8,
+      "name": "MacBook Air 15\"",
+      "category": "Bilgisayar",
+      "subtitle": "Geniş ekranlı, ince dizüstü.",
+      "description": "15 inç ekranı ve sessiz, fansız tasarımı ile çalışma ve taşınabilirlik için tasarlanmış dizüstü.",
+      "price": 1299,
+      "currency": "USD",
+      "image": "assets/images/macbook_air.png",
+      "specs": {
+        "Çip": "M2",
+        "Ağırlık": "3.3 lbs",
+        "Design": "Fanless"
+      }
+    },
+    {
+      "id": 12,
+      "name": "iPad Air",
+      "category": "Tablet",
+      "subtitle": "Günlük işler için hafif tablet.",
+      "description": "İnce tasarım ve dokunmatik ekran, çizimden not tutmaya kadar farklı kullanımlara uyum sağlar.",
+      "price": 599,
+      "currency": "USD",
+      "image": "assets/images/ipad_air.png",
+      "specs": {
+        "Çip": "M1",
+        "Ekran": "10.9\"",
+        "Bağlantı": "5G"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Apple Watch Ultra 2",
+      "category": "Saat",
+      "subtitle": "Dış mekân için akıllı saat.",
+      "description": "Dayanıklı gövde, parlak ekran ve uzun antrenmanlara uygun pil ömrü sunan akıllı saat.",
+      "price": 799,
+      "currency": "USD",
+      "image": "assets/images/watch.png",
+      "specs": {
+        "Case": "Titanium",
+        "Brightness": "3000 nits",
+        "Gps": "Precision dual-frequency"
+      }
+    },
+    {
+      "id": 19,
+      "name": "HomePod",
+      "category": "Ses",
+      "subtitle": "Oda için akıllı hoparlör.",
+      "description": "Odanın akustiğine uyum sağlayan ve uyumlu kaynaklarla uzamsal ses sunan hoparlör.",
+      "price": 299,
+      "currency": "USD",
+      "image": "assets/images/homepod.png",
+      "specs": {
+        "Ses": "Computational",
+        "Home": "Smart Hub",
+        "Sensing": "Room sensing"
+      }
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15",
+      "category": "Telefon",
+      "subtitle": "Renkli gövde ve çift kamera.",
+      "description": "A16 Bionic çip, USB-C bağlantısı ve 48 MP ana kamerasıyla günlük kullanım için bir telefon.",
+      "price": 799,
+      "currency": "USD",
+      "image": "assets/images/iphone_pink.png",
+      "specs": {
+        "Çip": "A16 Bionic",
+        "Malzeme": "Aluminum",
+        "Kamera": "48MP Main"
+      }
+    },
+    {
+      "id": 11,
+      "name": "iPad Pro 12.9\"",
+      "category": "Tablet",
+      "subtitle": "Geniş ekranlı profesyonel tablet.",
+      "description": "12,9 inç ekranı sayesinde tasarım, çizim ve çoklu görevler için geniş bir çalışma alanı sunar.",
+      "price": 1099,
+      "currency": "USD",
+      "image": "assets/images/ipad.png",
+      "specs": {
+        "Çip": "M2",
+        "Screen": "XDR",
+        "Pencil": "Hover support"
+      }
+    }
+  ]
+}
