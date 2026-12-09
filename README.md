@@ -8,7 +8,7 @@ Teknoloji ürünlerini keşfetmek, aramak, kategoriye göre filtrelemek ve sepet
 - Visual Studio Code (Flutter ve Dart eklentileri)
 - Android Studio SDK 
 
-Uygulama Flutter Material bileşenleri ile Dart standart kütüphanesini kullanır. Testler Flutter SDK'nın `flutter_test` aracını kullanır.
+Uygulama Flutter Material bileşenleri ile Dart standart kütüphanesini kullanır.
 
 ## Android'de çalıştırma
 
@@ -54,7 +54,3 @@ Görseller, uygulama Android emülatöründe çalıştırılırken alınmıştı
 | Katalog (ızgara) | Katalog (liste) | Ürün detayı | Dolu sepet | Boş sepet |
 | --- | --- | --- | --- | --- |
 | ![Izgara görünümü](screenshots/1-katalog.png) | ![Liste görünümü](screenshots/1-katalog2.png) | ![Ürün detayı](screenshots/2-urun-detayi.png) | ![Dolu sepet](screenshots/3-sepet-dolu.png) | ![Boş sepet](screenshots/4-sepet-bos.png) |
-
-## Eğitim verisi
-
-Ürün adları, demo fiyatları, teknik özellikler ve görseller [WANTAPI ürün verisinden](https://wantapi.com/products.php) alınan seçkiye dayanır. [Banner](https://wantapi.com/assets/banner.png) yönergede belirtilen görseldir. Açıklamalar Türkçedir. Ürün adları ve markalar ilgili hak sahiplerine aittir. Fiyatlar eğitim verisidir.
