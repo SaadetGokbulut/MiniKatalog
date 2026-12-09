@@ -54,7 +54,7 @@ Görseller, uygulama Android emülatöründe çalıştırılırken alınmıştı
 
 | Katalog (ızgara) | Katalog (liste) | Ürün detayı | Dolu sepet | Boş sepet |
 | --- | --- | --- | --- | --- |
-| ![Izgara görünümü](screenshots/1-katalog.png) | ![Liste görünümü](screenshots/1-katalog2.png) | ![Ürün detayı](screenshots/2-urun-detayi.png) | ![Dolu sepet](screenshots/3-sepet-dolu.png) | ![Boş sepet](screenshots/4-sepet-bos.png) |
+| ![Izgara görünümü](screenshots/01-katalog.png) | ![Liste görünümü](screenshots/1-katalog2.png) | ![Ürün detayı](screenshots/02-urun-detayi.png) | ![Dolu sepet](screenshots/03-sepet-dolu.png) | ![Boş sepet](screenshots/04-sepet-bos.png) |
 
 ## Eğitim verisi
 
